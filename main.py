@@ -3,7 +3,7 @@ users = {
     "david": "pass123"
 }
 
-attempts = 3
+attempts = 8
 
 while attempts > 0:
     print("\n=== Login ===")
